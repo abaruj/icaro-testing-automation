@@ -1,0 +1,11 @@
+# Archivos compilados (se generan solos al correr)
+out/
+*.class
+
+# Configuración personal de IntelliJ
+.idea/workspace.xml
+.idea/shelf/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
