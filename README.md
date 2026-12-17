@@ -14,4 +14,4 @@ Clonar el repositorio desde IntelliJ IDEA (**Clone Repository** o **Git | Clone*
 https://github.com/abaruj/icaro-testing-automation.git
 ```
 
-Luego, abrir en IntelliJ la carpeta de la clase correspondiente (por ejemplo, `Clase_02_Introduccion_a_Java_y_JVM`) mediante **File | Open**. El procedimiento completo se describe en el instructivo publicado en Ícaro: [PEGAR ACÁ EL LINK AL INSTRUCTIVO EN ÍCARO].
+Luego, abrir en IntelliJ la carpeta de la clase correspondiente (por ejemplo, `Clase_02_Introduccion_a_Java_y_JVM`) mediante **File | Open**. El procedimiento completo se describe en el instructivo publicado en Ícaro: [instructivo de clonado del repositorio](https://campus.icaro.org.ar/mod/forum/view.php?id=7781).

@@ -30,7 +30,7 @@ Cada práctica se encuentra en su propio paquete, de modo que cada una tiene su 
 
 ## Cómo obtener el código
 
-El procedimiento completo se describe en el instructivo de la clase: [Instructivo: clonar el repositorio de la clase 2 y abrirlo en IntelliJ]([PEGAR ACÁ EL LINK AL INSTRUCTIVO EN ÍCARO]).
+El procedimiento completo se describe en el instructivo de la clase: [Instructivo: clonar el repositorio de la clase 2 y abrirlo en IntelliJ](https://campus.icaro.org.ar/mod/forum/view.php?id=7781).
 
 En resumen: en la pantalla de bienvenida de IntelliJ, hacer clic en **Clone Repository**, pegar el siguiente enlace y hacer clic en **Clone**:
 
@@ -64,4 +64,4 @@ java Practica_04.Main
 
 ## Problemas frecuentes
 
-Los errores más habituales y sus soluciones se encuentran en la sección **Problemas frecuentes** del [instructivo]([PEGAR ACÁ EL LINK AL INSTRUCTIVO EN ÍCARO]). Ante cualquier otro error, copiar el mensaje completo y publicarlo en el foro de la clase.
+Los errores más habituales y sus soluciones se encuentran en la sección **Problemas frecuentes** del [instructivo](https://campus.icaro.org.ar/mod/forum/view.php?id=7781). Ante cualquier otro error, copiar el mensaje completo y publicarlo en el foro de la clase.
