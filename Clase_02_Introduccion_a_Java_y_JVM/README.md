@@ -18,6 +18,11 @@ Clase_02_Introduccion_a_Java_y_JVM/
 ├── Practica_02/Main.java   → Impresión de distintos tipos de datos, suma y concatenación
 ├── Practica_03/Main.java   → Ficha de presentación construida con textos y números
 ├── Practica_04/Main.java   → Compilación y ejecución desde la terminal
+├── Tarea_Foro/             → Tarea del foro: outputs y concatenado
+│   ├── Ejercicio_1/Presentacion.java
+│   ├── Ejercicio_2/Main.java
+│   ├── Ejercicio_3/Main.java
+│   └── README.md           → Resolución explicada, con outputs
 └── Teoria.md               → Apunte teórico de la clase
 ```
 
