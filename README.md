@@ -1,6 +1,6 @@
 # Testing Automation con Java (Ícaro)
 
-Repositorio del curso **Testing Automation con Java** de Ícaro, a cargo de la docente Aylén Baruj. Cada clase cuenta con su propia carpeta, que incluye el código desarrollado y un README.
+Repositorio del curso **Testing Automation con Java** de Ícaro, a cargo de la docente Laura Fernández. Cada clase cuenta con su propia carpeta, que incluye el código desarrollado y un README.
 
 ## Clases
 
