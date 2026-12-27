@@ -10,9 +10,9 @@ public class Main {
 
         //suma de caracteres
         System.out.println("10" + "5");  //el texto no se suma, se concatena
-        System.out.println("Laura " + "Fernández");  //con espacio
+        System.out.println("Aylen " + "Baruj");  //con espacio
 
         //System.out.println(sin espacio);
-        System.out.println("Laura" + "25");
+        System.out.println("Aylen" + "25");
     }
 }

@@ -1,6 +1,6 @@
 # Clase 02: Introducción a Java y la JVM
 
-Código de la clase 2 del curso **Testing Automation con Java** (Ícaro), a cargo de la docente Laura Fernández. En esta primera clase práctica se creó un proyecto en IntelliJ IDEA, se escribieron los primeros programas y se ejecutaron desde el IDE y desde la terminal.
+Código de la clase 2 del curso **Testing Automation con Java** (Ícaro), a cargo de la docente Aylén Baruj. En esta primera clase práctica se creó un proyecto en IntelliJ IDEA, se escribieron los primeros programas y se ejecutaron desde el IDE y desde la terminal.
 
 ## Contenidos de la clase
 
