@@ -5,6 +5,7 @@ Repositorio del curso **Testing Automation con Java** de Ícaro, a cargo de la d
 ## Clases
 
 - [Clase 02: Introducción a Java y la JVM](Clase_02_Introduccion_a_Java_y_JVM/): primeros programas, tipos de datos, concatenación y compilación desde la terminal.
+- [Clase 03: Datos y estructuras de control](Clase_03_Datos_y_estructuras_de_control/): variables, tipos de datos, colecciones, operadores, condicionales, bucles y lectura de datos con `Scanner`.
 
 ## Cómo obtener el código
 
