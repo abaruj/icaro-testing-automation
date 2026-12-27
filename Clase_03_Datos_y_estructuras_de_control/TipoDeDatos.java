@@ -13,7 +13,7 @@ public class TipoDeDatos {
         int numero = 6;   // tipo, nombre y valor. El = asigna el valor
 //---------------------------
         // Declaración: creo la variable, todavía sin valor
-        int numero2 = 25;
+        int numero2;
         int i;            // por convención, i se usa para contadores
 
         // Inicialización: le doy su primer valor
@@ -31,7 +31,7 @@ public class TipoDeDatos {
 
         // Tipos de datos referenciados
         // (empiezan con mayúscula y guardan una referencia a un objeto)
-        String nombre = "Aylu";              // texto: va con comillas dobles
+        String nombre = "Ana";               // texto: va con comillas dobles
         String vacio = null;                 // null: la variable no apunta a ningún objeto
         //arrays//
         int[] notas = {7, 9, 10};            // arreglo de enteros

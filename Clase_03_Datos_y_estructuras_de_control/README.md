@@ -1,6 +1,6 @@
 # Clase 03: Datos y estructuras de control
 
-Código de la clase 3 del curso **Testing Automation con Java** (Ícaro), a cargo de la docente Aylén Baruj. En esta clase se trabajó con variables y tipos de datos, colecciones, operadores, estructuras condicionales y repetitivas, y lectura de datos ingresados por teclado con la clase `Scanner`.
+Código de la clase 3 del curso **Testing Automation con Java** (Ícaro), a cargo de la docente Laura Fernández. En esta clase se trabajó con variables y tipos de datos, colecciones, operadores, estructuras condicionales y repetitivas, y lectura de datos ingresados por teclado con la clase `Scanner`.
 
 ## Contenidos de la clase
 
@@ -18,11 +18,12 @@ Código de la clase 3 del curso **Testing Automation con Java** (Ícaro), a carg
 Clase_03_Datos_y_estructuras_de_control/
 ├── Practica_05_Impresion_de_datos/Main.java            → Variables de distintos tipos e impresión en consola
 ├── Practica_06_Almacenamiento_fijo_dinamico/Main.java  → Array (tamaño fijo) y ArrayList (tamaño dinámico)
-├── Practica_07_Operadores/Main.java                    → Operadores aritméticos y relacionales
+├── Practica_07_Operadores/Main.java                    → Operadores aritméticos, relacionales y lógicos
 ├── Practica_08_Condicionales/Main.java                 → if-else y switch
 ├── Practica_09_Bucles/Main.java                        → Bucles while, do-while y for
 ├── Practica_10_Clase_Scanner/Main.java                 → Lectura de datos por teclado con Scanner
 ├── Practica_11_Ingreso_numero_Condicional/Main.java    → Ejemplo integrador: do-while con Scanner y contador
+├── TipoDeDatos.java                                    → Declaración, inicialización y tipos de datos
 └── Teoria.md                                           → Apunte teórico de la clase
 ```
 

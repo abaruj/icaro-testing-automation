@@ -3,9 +3,9 @@ public class Main {
     public static void main(String[] args) {
         String nombre = "Juan";
         String apellido = "Pérez";
-        int edad = 25;
+        int edad = 15;
         double altura = 1.78;
-        boolean estudiante = true;
+        boolean estudiante = false;
 
         System.out.println("=========Ficha personal==========");
         System.out.println("Nombre: " + nombre);

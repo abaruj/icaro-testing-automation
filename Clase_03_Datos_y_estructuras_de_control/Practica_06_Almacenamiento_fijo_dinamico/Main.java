@@ -26,8 +26,8 @@ public class Main {
         Lista.add(8);
         Lista.add(9);
 
-        System.out.println("===== Lista de temperaturas dinámica =====");
-        System.out.println("Temp[0] = " + temperaturas[0]); //ejemplo con temperaturas
+        System.out.println("===== Array y lista dinámica =====");
+        System.out.println("Temperatura = " + temperaturas[2]); //ejemplo con temperaturas
         System.out.println("Notas: " + Lista);  //ejemplo con notas
         System.out.println("Cantidad de notas: " + Lista.size());   // en la lista es size()
 
@@ -39,8 +39,8 @@ public class Main {
 
         //eliminar elementos
         System.out.println("Antes de eliminar: " + Lista);   // [7, 8, 9]
-        Lista.remove(Integer.valueOf(9));
-        System.out.println("Despues de eliminar: " + Lista); // [7, 8]
+        Lista.remove(Integer.valueOf(7));
+        System.out.println("Despues de eliminar: " + Lista); // [8, 9]
 
     }
 }

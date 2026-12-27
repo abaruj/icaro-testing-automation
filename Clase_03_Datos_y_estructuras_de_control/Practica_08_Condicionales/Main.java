@@ -4,9 +4,9 @@ package Practica_08_Condicionales;
 public class Main {
     public static void main(String[] args) {
         // Ejemplo con if-else
-        int hora = 12;
+        int hora = 22;
         
-        if (hora < 12) {
+        if (hora <= 12) {
             System.out.println("Buenos días");
         } else if (hora < 19) {
             System.out.println("Buenas tardes");

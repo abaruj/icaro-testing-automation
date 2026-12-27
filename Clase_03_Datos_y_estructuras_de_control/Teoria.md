@@ -74,7 +74,7 @@ En los lenguajes existen dos tipos de datos:
 
 Son tipos de datos con dimension y caracteristicas preestablecidas dentro del lenguaje. Cuando se crea alguna de estas variables, el sistema le asigna una direccion y una dimension especifica.
 
-Por ejemplo, si en una variable del tipo entero almacenamos el numero 1, en el sistema este valor ocupa lo mismo que si guardamos una cifra de 6 digitos (ej: 5.000.000).
+Por ejemplo, si en una variable del tipo entero almacenamos el numero 1, en el sistema este valor ocupa lo mismo que si guardamos una cifra de 7 digitos (ej: 5.000.000).
 
 ### Datos Referenciados
 
@@ -240,7 +240,7 @@ colores.add("Rojo");
 colores.add("Verde");
 colores.add("Rojo"); // No se agrega (duplicado)
 
-System.out.println(colores); // [Rojo, Verde]
+System.out.println(colores); // Rojo y Verde (el orden no esta garantizado)
 ```
 
 ### TreeSet
@@ -303,6 +303,7 @@ System.out.println(a != b);  // Diferente que: true
 
 - && (AND): Verdadero si ambas condiciones son verdaderas
 - || (OR): Verdadero si al menos una condicion es verdadera
+- ! (NOT): Invierte el valor de una condicion
 
 Tanto los operadores relacionales como los condicionales devuelven un valor booleano: true o false.
 
