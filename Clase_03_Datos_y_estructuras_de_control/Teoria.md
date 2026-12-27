@@ -162,6 +162,30 @@ System.out.println(numeros[0]); // Imprime: 10
 System.out.println(numeros.length); // Imprime: 3
 ```
 
+#### Para que sirve length
+
+`length` indica cuantos elementos tiene el arreglo, sin necesidad de contarlos a mano. Si el arreglo pasa de 3 a 7 elementos, el codigo que usa `length` sigue funcionando sin cambios.
+
+```java
+int[] temperaturas = {20, 25, 30};
+
+System.out.println("Dias registrados: " + temperaturas.length); // Imprime: 3
+```
+
+Como el primer indice es 0, el ultimo elemento esta siempre en la posicion `length - 1`.
+
+#### No confundir length, length() y size()
+
+Para pedir la cantidad de elementos, cada tipo usa un nombre distinto:
+
+| Tipo | Como se escribe | Observacion |
+|------|-----------------|-------------|
+| Array | `temperaturas.length` | Sin parentesis: es un atributo |
+| String | `nombre.length()` | Con parentesis: es un metodo |
+| ArrayList | `notas.size()` | Se llama `size`, no `length` |
+
+Un error comun es escribir `temperaturas.length()` o `notas.length`: ambos dan error de compilacion.
+
 ### List (Listas)
 
 Se caracteriza por ser una secuencia de elementos dispuestos en un cierto orden. En una lista, el orden es dato, es decir, el orden es informacion importante que la lista tambien nos esta almacenando.
