@@ -1,6 +1,7 @@
 package Practica_15_Herencia_simple;
 import java.util.ArrayList;
 
+// Un Profesor es una Persona que además tiene una lista de alumnos (objetos dentro de objetos)
 public class Profesor extends Persona {
     private ArrayList<Alumno> alumnos;
     
@@ -25,7 +26,7 @@ public class Profesor extends Persona {
         this.alumnos = alumnos;
     }
     
-    // Método para agregar alumno
+    // Recibe un objeto Alumno completo y lo suma a la lista
     public void agregarAlumno(Alumno alumno) {
         this.alumnos.add(alumno);
     }  
