@@ -1,6 +1,9 @@
 package Practica_15_Herencia_simple;
 
 // Clase padre: reúne lo que tienen en común Alumno, Profesor y NoDocente
+// GUÍA PASO A PASO de esta práctica:
+// https://github.com/abaruj/icaro-testing-automation/blob/main/Clase_04_Programacion_orientada_a_objetos/Practica_15_Herencia_simple/README.md
+// PASO 1: empezar por acá. Todos los alumnos, profesores y no docentes son personas.
 public class Persona {
   private String nombre;
   private String apellido;

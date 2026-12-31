@@ -1,7 +1,9 @@
 package Practica_15_Herencia_simple;
 
-
 // DEMO: recorrer en este orden: Persona, Alumno, Profesor, NoDocente y por último este Main
+// GUÍA PASO A PASO de esta práctica:
+// https://github.com/abaruj/icaro-testing-automation/blob/main/Clase_04_Programacion_orientada_a_objetos/Practica_15_Herencia_simple/README.md
+// PASO 5: este es el único archivo de la práctica que se ejecuta.
 public class Main {
     public static void main(String[] args) {
         // Se crea el alumno y se le cargan materias
@@ -14,6 +16,7 @@ public class Main {
         Profesor profesor1=new Profesor("Ana ", "Martinez");
         profesor1.agregarAlumno(alumno1);
 
+        // Se crea el no docente con nombre, apellido y área
         NoDocente noDocente1=new NoDocente("Carlos ", "Lopez", "Administración");
 
         //Mostrar informacion
