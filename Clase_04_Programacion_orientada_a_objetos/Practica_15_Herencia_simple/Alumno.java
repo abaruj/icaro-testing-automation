@@ -1,11 +1,14 @@
 package Practica_15_Herencia_simple;
-
 import java.util.ArrayList;
 
 // "extends" = herencia: un Alumno ES una Persona y suma sus propios datos
+// GUÍA PASO A PASO de esta práctica:
+// https://github.com/abaruj/icaro-testing-automation/blob/main/Clase_04_Programacion_orientada_a_objetos/Practica_15_Herencia_simple/README.md
+// PASO 2: acá no se escribe nombre ni apellido porque ya vienen de Persona.
 public class Alumno extends Persona {
     private String matricula;
     private Double nota;
+    // ArrayList<String> es una lista de textos que puede crecer
     private ArrayList<String> materias;
     
     // Constructor vacío.

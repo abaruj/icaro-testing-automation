@@ -24,6 +24,8 @@ Clase_04_Programacion_orientada_a_objetos/
 
 La numeración de las prácticas continúa la de la clase 3. Las prácticas 13 y 14 utilizan la clase `Estudiante` de la práctica 12, por eso la importan con `import`.
 
+**¿Cuesta entender la práctica 15?** Ver la [guía paso a paso](Practica_15_Herencia_simple/README.md).
+
 ## Requisitos
 
 - **JDK 25** (versión utilizada en clase).
